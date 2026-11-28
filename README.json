@@ -61,7 +61,7 @@
             "open_issues": 2,
             "owner": "zjunlp",
             "repo": "EasyEdit",
-            "stars": 2947,
+            "stars": 2946,
             "topics": [
               "artificial-intelligence",
               "baichuan",
@@ -103,7 +103,7 @@
             "open_issues": 0,
             "owner": "zjunlp",
             "repo": "Prompt4ReasoningPapers",
-            "stars": 1009,
+            "stars": 1008,
             "topics": [
               "arithmetic-reasoning",
               "artificial-intelligence",
@@ -867,7 +867,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T19:41:17.964Z",
+    "last_updated": "2026-11-28T18:32:25.618Z",
     "original_repository_info": {
       "archived": false,
       "description": "[EMNLP 2022] Generative Knowledge Graph Construction: A Review",
