@@ -58,7 +58,7 @@
             "language": "Jupyter Notebook",
             "license": "MIT",
             "last_commit": "2026-11-07T06:22:27Z",
-            "open_issues": 2,
+            "open_issues": 1,
             "owner": "zjunlp",
             "repo": "EasyEdit",
             "stars": 2948,
@@ -867,7 +867,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T18:55:18.238Z",
+    "last_updated": "2026-11-30T23:45:20.975Z",
     "original_repository_info": {
       "archived": false,
       "description": "[EMNLP 2022] Generative Knowledge Graph Construction: A Review",
