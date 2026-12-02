@@ -30,13 +30,13 @@ We present the advantages and weaknesses of each paradigm in terms of different 
 Based on the review, we suggest promising research directions for the future. Our contributions are threefold: (1) We present a detailed, complete taxonomy for the generative KGC methods;
 (2) We provide a theoretical and empirical analysis of the generative KGC methods;
 (3) We propose several research directions that can be developed in the future.
-For more resources about knowledge graph construction, please check our tookit [DeepKE](https://github.com/zjunlp/DeepKE) ⭐ 4,484 | 🐛 0 | 🌐 Python | 📅 2026-07-13.
+For more resources about knowledge graph construction, please check our tookit [DeepKE](https://github.com/zjunlp/DeepKE) ⭐ 4,485 | 🐛 0 | 🌐 Python | 📅 2026-07-13.
 
 ## *👋 News!*
 
-* We release [DeepKE-LLM](https://github.com/zjunlp/DeepKE/tree/main/example/llm) ⭐ 4,484 | 🐛 0 | 🌐 Python | 📅 2026-07-13 to support **knowledge extraction** with [KnowLM](https://github.com/zjunlp/KnowLM) ⭐ 1,383 | 🐛 0 | 🌐 Python | 📅 2025-01-11, [ChatGLM](https://github.com/THUDM/ChatGLM-6B) ⭐ 40,827 | 🐛 608 | 🌐 Python | 📅 2024-06-27, LLaMA-series, GPT-series etc.
-* We release [EasyEdit](https://github.com/zjunlp/EasyEdit) ⭐ 2,948 | 🐛 1 | 🌐 Jupyter Notebook | 📅 2026-11-07, an easy-to-use framework to edit Large Language Models.
-* We release a [survey](https://arxiv.org/abs/2212.09597) and [paper-list](https://github.com/zjunlp/Prompt4ReasoningPapers) ⭐ 1,008 | 🐛 0 | 📅 2025-05-21 for **reasoning with language model prompting**.
+* We release [DeepKE-LLM](https://github.com/zjunlp/DeepKE/tree/main/example/llm) ⭐ 4,485 | 🐛 0 | 🌐 Python | 📅 2026-07-13 to support **knowledge extraction** with [KnowLM](https://github.com/zjunlp/KnowLM) ⭐ 1,383 | 🐛 0 | 🌐 Python | 📅 2025-01-11, [ChatGLM](https://github.com/THUDM/ChatGLM-6B) ⭐ 40,823 | 🐛 608 | 🌐 Python | 📅 2024-06-27, LLaMA-series, GPT-series etc.
+* We release [EasyEdit](https://github.com/zjunlp/EasyEdit) ⭐ 2,951 | 🐛 1 | 🌐 Jupyter Notebook | 📅 2026-11-07, an easy-to-use framework to edit Large Language Models.
+* We release a [survey](https://arxiv.org/abs/2212.09597) and [paper-list](https://github.com/zjunlp/Prompt4ReasoningPapers) ⭐ 1,008 | 🐛 0 | 📅 2026-12-01 for **reasoning with language model prompting**.
 * We release a prompt\&KG paper-list at [PromptKG](https://github.com/zjunlp/PromptKG) ⭐ 734 | 🐛 0 | 🌐 Python | 📅 2024-03-22.
 * Congratulations! Our work has been accepted by the EMNLP2022 main conference.
 * Due to the rise of generative extraction methods in the NLP community，we summarize recent progress in generative KGC and release our paper  on [arivx](https://arxiv.org/pdf/2210.12714.pdf).
@@ -382,7 +382,7 @@ The time for each paper is based on its first arXiv version (if exists) or estim
 | [A Unified Generative Framework for Various NER Subtasks](https://aclanthology.org/2021.acl-long.451/)                                                               |     Indice-based     |   ACL 2021  |               [BARTNER](https://github.com/yhcc/BARTNER) ⭐ 222 \| 🐛 18 \| 🌐 Python \| 📅 2022-08-22              |
 | [GRIT: Generative Role-filler Transformers for Document-level Event Entity Extraction](https://aclanthology.org/2021.eacl-main.52/)                                  |     Indice-based     |   EACL2021  |         [GRIT](https://github.com/xinyadu/grit_doc_event_entity) ⭐ 57 \| 🐛 1 \| 🌐 Python \| 📅 2021-04-10        |
 | [Document-Level Event Argument Extraction by Conditional Generation](https://aclanthology.org/2021.naacl-main.69/)                                                   |      Blank-based     |  NAACL 2021 |           [BART-Gen](https://github.com/raspberryice/gen-arg) ⭐ 121 \| 🐛 10 \| 🌐 HTML \| 📅 2023-03-28           |
-| [Structured Prediction as Translation between Augmented Natural Languages](https://openreview.net/forum?id=US-TP-xnXI)                                               |    Label-augmented   |  ICLR 2021  |             [TANL](https://github.com/amazon-research/tanl) ⭐ 137 \| 🐛 2 \| 🌐 Python \| 📅 2022-02-02            |
+| [Structured Prediction as Translation between Augmented Natural Languages](https://openreview.net/forum?id=US-TP-xnXI)                                               |    Label-augmented   |  ICLR 2021  |             [TANL](https://github.com/amazon-research/tanl) ⭐ 138 \| 🐛 2 \| 🌐 Python \| 📅 2022-02-02            |
 | [Intent Classification and Slot Filling for Privacy Policies](https://aclanthology.org/2021.acl-long.340/)                                                           | Structure-linearized |   ACL 2021  |            [PolicyIE](https://github.com/wasiahmad/PolicyIE) ⭐ 11 \| 🐛 1 \| 🌐 Python \| 📅 2021-08-04            |
 | [Autoregressive Entity Retrieval](https://openreview.net/forum?id=5k8F6UU39V)                                                                                        |    Label-augmented   |  ICLR 2021  |                           [GENRE](https://github.com/facebookresearch/GENRE) ⚠️ Archived                           |
 | [Augmented Natural Language for Generative Sequence Labeling](https://aclanthology.org/2020.emnlp-main.27/)                                                          |    Label-augmented   |  EMNLP 2020 |                                                          -                                                         |
@@ -402,4 +402,4 @@ If you find this repository useful to your research or work, it is really apprec
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
